@@ -82,8 +82,3 @@ Permitir que un índice no hay que grabar la fecha de fin de vigencia
 To-Do
 Contrato, descripción, CIF, Descripción, datos revisión (VKmr, Vkmr-1, X, IndRev, C, Tt-1, Tt, fecha vigencia inicio) y sin fin de vigencia.
 
-1. Item 1
-1. Item 2
-1. Item 3
-   1. Item 3a
-   1. Item 3b
