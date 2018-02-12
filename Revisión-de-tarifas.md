@@ -60,7 +60,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. Tiene que existir una tarifa base. Este campo no es editable.
    1. Hay que indicar una fecha de inicio de vigencia.
    1. Los campos viajeros-kilómetros se cargan con los valores existentes en el sistema. Se pueden editar.
-   1. ΔIPCmedio se obtiene del índice de precios aplicable vigente a fecha de vigencia de la tarifa.
+   1. ` ΔIPCmedio ` se obtiene del índice de precios vinculado al contrato y vigente a fecha de vigencia de la tarifa.
    1. Por defecto la tarifa se marca como base.
    1. La tarifa resultante se calcula a partir del resto de valores. No es editable.
    1. [_Calcular_] re-calcula la tarifa resultante.
