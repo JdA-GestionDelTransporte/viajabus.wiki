@@ -38,18 +38,23 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
 
 1. Desde un contrato llegamos a la pantalla de Listado de tarifas del contrato:
 ![image](https://user-images.githubusercontent.com/1719440/36046204-6ce61978-0dd8-11e8-8b4d-3a00224c1d9d.png)
-   1. Esta pantalla muestra la relación / historia de tarifas.
+   1. Esta pantalla muestra la relación / historia de tarifas ordenadas por fecha.
    1. Indica si una tarifa es _Tarifa base_. Sólo puede haber una tarifa base.
    1. Indica si una tarifa es _Extraordinario_ u _Ordinaria_ en cuyo caso reseña si corresponde a datos calculados por el sistema o ajuste manual (_Datos teóricos Sí / No_).
    1. Una tarifa extraordinaria, con el botón lupa, visualiza los datos de auditoría.
    1. Lupa en una ordinaria muestra los datos de cálculo y auditoría.
    1. Se puede cambiar el indicador de Tarifa base. Al guardar cambios si hay más de una tarifa base se muestra aviso de error.
    1. Se puede editar el importe de una tarifa extraordinaria.
-   ```diff
-   + Determinar si se pueden editar Fechas de inicio y fin de vigencia y qué controles se aplicarían
-   + Determinar qué implicaciones tiene borrar una tarifa ¿tiene quedarnos sin una tarifa vigente?
-   ```
+   1. Se pueden editar las fechas de inicio y fin de vigencia de las tarifas existentes, teniendo en cuenta:
+      1. No se admiten solapes de fechas entre tarifas.
+      1. No puede haber más de una tarifa sin fecha de fin de vigencia.
+      1. Se permite la existencia de _huecos_ entre las fechas de las diferentes tarifas.
+      1. Debe existir una tarifa vigente a la fecha en que se realiza la edición.
+   1. Se pueden suprimir tarifas siempre que haya una vigente a la fecha de la acción.
+   1. Al modificar una tarifa o suprimirla, se actualizan los datos de auditoría.
+
 1. Con [_Nuevo_] se crea una tarifa extraordinaria.
+
 1. Con [_Revisar Tarifa Ordinaria_] se crea una tarifa ordinaria:
 ![image](https://user-images.githubusercontent.com/1719440/36049534-5f918acc-0de3-11e8-8169-55890997893d.png)
    1. Tiene que existir una tarifa base. Este campo no es editable.
@@ -59,14 +64,14 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. Por defecto la tarifa se marca como base.
    1. La tarifa resultante se calcula a partir del resto de valores. No es editable.
    1. [_Calcular_] re-calcula la tarifa resultante.
-   1. [_Guardar_] crea la nueva tarifa. Si hay una tarifa vigente la cierra al día anterior de la nueva tarifa. Si es tarifa base desmarca cualquier otra tarifa base existente.
-   ```diff
-   + Ver si controlar si una nueva tarifa empieza antes que una vigente y qué pasaría con el cierre automático.
-   ```
+   1. [_Guardar_] crea la nueva tarifa:
+      1. Si hay una tarifa vigente la cierra al día anterior de la nueva tarifa **Sin afectar a sus datos de auditoría**.
+      1. Si es tarifa base, desmarca cualquier otra tarifa base existente. **Sin afectar a sus datos de auditoría**.
+
 1. Pantalla consulta datos de cálculo de tarifa ordinaria:
 ![image](https://user-images.githubusercontent.com/1719440/36050910-9d25bb42-0de8-11e8-8ea6-27f0ea9495d2.png)
    1. Todos los campos son de consulta. No se pueden editar.
-   1. Para modificar una tarifa ordinaria hay que borrarla y volverla a crear.
+   1. Para modificar una tarifa ordinaria se debe borrar y crear una nueva.
 
 
 # Tipar índices revisión de precios
