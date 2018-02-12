@@ -1,5 +1,14 @@
 Recopilación de ideas y conceptos relacionados con la funcionalidad de revisión de tarifas.
 
+### ToC
+1. [Definiciones](#definiciones)
+1. [Descripción revisión unitaria](#descripción-revisión-unitaria)
+1. [Tipo de índice `Revisión de precios`](#tipo-de-índice-revisión-de-precios)
+1. [Informe básico de tarifas](#informe-básico-de-tarifas)
+
+***
+
+
 # Definiciones
 * **Tarifa Partícipe Empresa**: (TPE) tarifa por kilómetro, en euros y sin IVA, que se utiliza para obtener la tarifa de usuario.
 * **Revisión unitaria** de tarifas: permita revisar la TPE de un contrato.
@@ -32,6 +41,9 @@ El Porcentaje evolución viajeros-kilómetros ` X ` se calcula aplicando la fór
 | ` X ` | Porcentaje evolución viajeros-kilómetros |
 | ` VKmr ` | Viajeros-kilómetros del año natural anterior a la revisión |
 | ` VKmr-1 ` | Viajeros-kilómetros del año anterior a ` VKmr ` |
+
+[⇡ Ir a ToC](#toc)
+
 
 # Descripción revisión unitaria
 _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisión_Tarifas_v01r03_SE.odt)_
@@ -73,17 +85,37 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. Todos los campos son de consulta. No se pueden editar.
    1. Para modificar una tarifa ordinaria se debe borrar y crear una nueva.
 
+[⇡ Ir a ToC](#toc)
 
-# Tipar índices revisión de precios
-To-Do
-Preeliminar:
 
-Para el año que viene hay que indicar qué indice de revisión de precio aplica al contrato.
-El indice se aplica por contrato
-Hay que tipar los índices
-Permitir que un índice no hay que grabar la fecha de fin de vigencia
+# Tipo de índice `Revisión de precios`
+Hemos detectado que para la revisión de tarifas, el índice de precios a aplicar durante el cálculo de una revisión ordinaria es diferente en función del contrato y el tiempo.
 
-# Informe básico
-To-Do
-Contrato, descripción, CIF, Descripción, datos revisión (VKmr, Vkmr-1, X, IndRev, C, Tt-1, Tt, fecha vigencia inicio) y sin fin de vigencia.
+Más detalles en [Evolucionar la gestión de índices - Crear tipos - Vincular a contratos](https://github.com/JdA-GestionDelTransporte/viajabus/issues/39)
 
+[⇡ Ir a ToC](#toc)
+
+
+# Informe básico de tarifas
+Definimos un informe básico de tarifas existentes en el sistema, sin filtros, que genera una hoja de cálculo con las siguientes columnas:
+* Código de contrato
+* Descripción del contrato
+* CIF empresa
+* Descripción empresa
+* Fecha inicio vigencia tarifa
+* Fecha fin vigencia tarifa
+* Importe tarifa (` Tt `)
+* Tipo tarifa (ordinaria / extraordinaria)
+* Tarifa base (Si / No)
+* Cálculo editado (Si / No)
+* Campo tarifa base (` Tt-1 `)
+* Coeficiente de renovación (` C `)
+* Índice de revisión (` IndRev `)
+* Evolución Kms (` X `)
+* Viajeros-kilómetros (` VKmr `)
+* Viajeros-kilómetros anterior (` VKmr-1 `)
+* Auditoría usuario
+* Auditoría fecha
+* Auditoría acción
+
+[⇡ Ir a ToC](#toc)
