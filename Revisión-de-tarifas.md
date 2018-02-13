@@ -104,6 +104,7 @@ Definimos un informe básico de tarifas existentes en el sistema, sin filtros, q
 * Descripción empresa
 * Fecha inicio vigencia tarifa
 * Fecha fin vigencia tarifa
+* Comentario tarifa
 * Importe tarifa (` Tt `)
 * Tipo tarifa (ordinaria / extraordinaria)
 * Tarifa base (Si / No)
@@ -117,5 +118,8 @@ Definimos un informe básico de tarifas existentes en el sistema, sin filtros, q
 * Auditoría usuario
 * Auditoría fecha
 * Auditoría acción
+
+Más detalles en [Informe básico de tarifas](https://github.com/JdA-GestionDelTransporte/viajabus/issues/40)
+
 
 [⇡ Ir a ToC](#toc)
