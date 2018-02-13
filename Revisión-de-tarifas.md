@@ -64,6 +64,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
       1. Debe existir una tarifa vigente a la fecha en que se realiza la edición.
    1. Se pueden suprimir tarifas siempre que haya una vigente a la fecha de la acción.
    1. Al modificar una tarifa o suprimirla, se actualizan los datos de auditoría.
+   1. Según [Revisión de tarifas. Campo comentarios](https://github.com/JdA-GestionDelTransporte/viajabus/issues/42), existe un campo en la tarifa para comentarios, que se muestra en esta pantalla y que se puede editar.
 
 1. Con [_Nuevo_] se crea una tarifa extraordinaria.
 
@@ -79,6 +80,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. [_Guardar_] crea la nueva tarifa:
       1. Si hay una tarifa vigente la cierra al día anterior de la nueva tarifa **Sin afectar a sus datos de auditoría**.
       1. Si es tarifa base, desmarca cualquier otra tarifa base existente. **Sin afectar a sus datos de auditoría**.
+   1. Según [Revisión de tarifas. Campo comentarios](https://github.com/JdA-GestionDelTransporte/viajabus/issues/42), existe un campo en la tarifa para comentarios.
 
 1. Pantalla consulta datos de cálculo de tarifa ordinaria:
 ![image](https://user-images.githubusercontent.com/1719440/36050910-9d25bb42-0de8-11e8-8ea6-27f0ea9495d2.png)
