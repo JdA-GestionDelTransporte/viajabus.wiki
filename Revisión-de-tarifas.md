@@ -73,7 +73,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. Tiene que existir una tarifa base. Este campo no es editable.
    1. Hay que indicar una fecha de inicio de vigencia.
    1. Los campos viajeros-kilómetros se cargan con los valores existentes en el sistema. Se pueden editar.
-   1. ` ΔIPCmedio ` se obtiene del índice de precios vinculado al contrato y vigente a fecha de vigencia de la tarifa.
+   1. ` ΔIPCmedio ` se obtiene del índice de precios vinculado al contrato y vigente a fecha de vigencia de la tarifa. Es editable.
    1. Por defecto la tarifa se marca como base.
    1. La tarifa resultante se calcula a partir del resto de valores. No es editable.
    1. [_Calcular_] re-calcula la tarifa resultante.
@@ -81,6 +81,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
       1. Si hay una tarifa vigente la cierra al día anterior de la nueva tarifa **Sin afectar a sus datos de auditoría**.
       1. Si es tarifa base, desmarca cualquier otra tarifa base existente. **Sin afectar a sus datos de auditoría**.
    1. Según [Revisión de tarifas. Campo comentarios](https://github.com/JdA-GestionDelTransporte/viajabus/issues/42), existe un campo en la tarifa para comentarios.
+   1. En [Revisión tarifa ordinaria. Operatoria](https://github.com/JdA-GestionDelTransporte/viajabus/issues/43), se describe el funcionamiento general de esta pantalla.
 
 1. Pantalla consulta datos de cálculo de tarifa ordinaria:
 ![image](https://user-images.githubusercontent.com/1719440/36050910-9d25bb42-0de8-11e8-8ea6-27f0ea9495d2.png)
