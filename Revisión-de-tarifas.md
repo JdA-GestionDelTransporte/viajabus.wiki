@@ -73,7 +73,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. Tiene que existir una tarifa base. Este campo no es editable.
    1. Hay que indicar una fecha de inicio de vigencia.
    1. Los campos viajeros-kilómetros se cargan con los valores existentes en el sistema. Se pueden editar.
-   1. ` ΔIPCmedio ` se obtiene del índice de precios vinculado al contrato y vigente a fecha de vigencia de la tarifa. Es editable.
+   1. ` ΔIPCmedio ` se obtiene del índice de revisión vinculado al contrato y vigente a fecha de vigencia de la tarifa. Es editable.
    1. Por defecto la tarifa se marca como base.
    1. La tarifa resultante se calcula a partir del resto de valores. No es editable.
    1. [_Calcular_] re-calcula la tarifa resultante.
@@ -92,7 +92,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
 
 
 # Tipo de índice `Revisión de precios`
-Hemos detectado que para la revisión de tarifas, el índice de precios a aplicar durante el cálculo de una revisión ordinaria es diferente en función del contrato y el tiempo.
+Hemos detectado que para la revisión de tarifas, el valor del índice a aplicar durante el cálculo de una revisión ordinaria es diferente en función del contrato y el tiempo.
 
 Más detalles en [Evolucionar la gestión de índices - Crear tipos - Vincular a contratos](https://github.com/JdA-GestionDelTransporte/viajabus/issues/39)
 
