@@ -51,7 +51,7 @@ El Porcentaje evolución viajeros-kilómetros ` X ` se calcula aplicando la fór
 _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisión_Tarifas_v01r03_SE.odt)_
 
 1. Desde un contrato llegamos a la pantalla de Listado de tarifas del contrato:
-![Revisión de tarifas del contrato](images/Revisión-de-tarifas/listado-tarifas-contrato.png)
+![Revisión de tarifas del contrato](images/Revision-de-tarifas/listado-tarifas-contrato.png)
    1. Esta pantalla muestra la relación / historia de tarifas ordenadas por fecha.
    1. Indica si una tarifa es _Tarifa base_. Sólo puede haber una tarifa base.
    1. Indica si una tarifa es _Extraordinario_ u _Ordinaria_ en cuyo caso reseña si corresponde a datos calculados por el sistema o ajuste manual (_Datos teóricos Sí / No_).
@@ -71,7 +71,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
 1. Con [_Nuevo_] se crea una tarifa extraordinaria.
 
 1. Con [_Revisar Tarifa Ordinaria_] se crea una tarifa ordinaria:
-![Cálculo de revisión de tarifas](images/Revisión-de-tarifas/cálculo-revisión-tarifas.png)
+![Cálculo de revisión de tarifas](images/Revision-de-tarifas/calculo-revision-tarifas.png)
    1. Tiene que existir una tarifa base. Este campo no es editable.
    1. Hay que indicar una fecha de inicio de vigencia.
    1. Los campos viajeros-kilómetros se cargan con los valores existentes en el sistema. Se pueden editar.
@@ -86,7 +86,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. En [Revisión tarifa ordinaria. Operatoria](https://github.com/JdA-GestionDelTransporte/viajabus/issues/43), se describe el funcionamiento general de esta pantalla.
 
 1. Pantalla consulta datos de cálculo de tarifa ordinaria:
-![Consulta de datos de cálculo de revisión de tarifas](images/Revisión-de-tarifas/consulta-datos-cálculo-revisión-tarifas.png)
+![Consulta de datos de cálculo de revisión de tarifas](images/Revision-de-tarifas/consulta-datos-calculo-revison-tarifas.png)
    1. Todos los campos son de consulta. No se pueden editar.
    1. Para modificar una tarifa ordinaria se debe borrar y crear una nueva.
 
