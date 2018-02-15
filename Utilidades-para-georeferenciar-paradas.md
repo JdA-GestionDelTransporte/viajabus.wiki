@@ -55,11 +55,11 @@ Ilustramos un ejemplo para obtener las coordenadas de la estación de autobuses 
 [⇡ Ir a ToC](#toc)
 
 # Visualizar en mapa un punto y convertir coordenadas
-En la página http://epsg.io/ hay herramientas para visualizar un punto en un mapa, utilizar diferentes mapas ([Google Maps](https://www.google.es/maps), [Open Street Map](https://www.openstreetmap.org), ...). También puedes utilizar diferentes sistemas de coordenadas y trasladar coordenadas de un sistema a otro.
+En la página http://epsg.io/ hay herramientas para visualizar un punto en un mapa utilizando diferentes mapas ([Google Maps](https://www.google.es/maps), [Open Street Map](https://www.openstreetmap.org), ...). También puedes emplear diferentes sistemas de coordenadas y trasladar coordenadas de un sistema a otro.
 
 ![Web epsg.io](images/Paradas/ugp-epsg-01.png)
 
-Relacionamos varios ejemplos de uso a partir del ejemplo de la estación de autobuses Plaza de Armas de Sevilla.
+Relacionamos varios ejemplos de uso a partir del ejemplo anterior de la estación de autobuses.
 
 ## Visualizar un lugar en los diferentes mapas disponibles ##
 1. Desde la página inicial de [epsg.io](http://epsg.io/) pulsa en ` Get position on a map `:
@@ -70,8 +70,8 @@ Relacionamos varios ejemplos de uso a partir del ejemplo de la estación de auto
 
    ![Interfaz general del mapa](images/Paradas/ugp-epsg-03.png)
 
-   1. Con los botones `+ ` y ` - ` (área resaltada ` 1 `) o la rueda del ratón,  varias el nivel de acercamiento y arrastrando sobre el mapa sitúas la cruceta sobre el punto deseado.
-   1. En el desplegable ` 2 ` podes seleccionar el mapa a utilizar de los disponibles en la lista.
+   1. Con los botones `+ ` y ` - ` (área resaltada ` 1 `) o la rueda del ratón,  modificas el nivel de acercamiento y arrastrando sobre el mapa sitúas la cruceta sobre el punto deseado.
+   1. En el desplegable ` 2 ` puedes seleccionar el mapa a utilizar de los disponibles en la lista.
    1. En el área ` 3 ` ves las coordenadas sobre las que se encuentra la cruceta. En la zona inferior del mapa se reseña el sistema de coordenadas en uso; en el ejemplo el sistema que utiliza Google.
    1. En el área ` 4 ` se supone que puedes introducir una dirección, aunque actualmente no parece funcionar.
 
@@ -119,7 +119,7 @@ Relacionamos varios ejemplos de uso a partir del ejemplo de la estación de auto
    1. Otros puntos de interés:
 
       1. Pulsando en ` Swap ` intercambias el sistema de coordenadas y los valores entre la zona de entrada y de salida.
-      1. Pulsando en ` Show position on a map ` se visualiza el mapa centrado en las coordenadas indicadas:
+      1. Pulsando en ` Show position on a map ` visualizas el mapa centrado en las coordenadas indicadas:
 
          ![Mapa coordenadas transformadas](images/Paradas/ugp-epsg-13.png)
 
