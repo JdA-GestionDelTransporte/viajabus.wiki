@@ -1,8 +1,7 @@
-# Welcome to the viajabus wiki!
+# Welcome
+Bienvenidas a la Wiki de Viajabus. Estas páginas están principalmente orientadas a mantener información relacionada con el esfuerzo de desarrollo e implantación de Viajabus.
+
+Puedes utilizar la relación lateral (en la derecha) para los detalles de las diferentes secciones.
+
 Por algún lado hay que empezar. Veremos lo que esto da de sí.
 
-## Tarifas ##
-[[Revisión de tarifas|Revisión-de-tarifas]]. Todo lo relacionado con la funcionalidad de revisión de tarifas.
-
-## Utilidades ##
-[[Georeferenciar paradas|Georeferenciar]]. Cómo obtener las coordenadas de una parada desde un mapa, convertir coordenadas y obtener la dirección postal.

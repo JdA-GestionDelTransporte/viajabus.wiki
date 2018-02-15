@@ -1,5 +1,7 @@
 Recopilación de ideas y conceptos relacionados con la funcionalidad de revisión de tarifas.
 
+Por ahora lo que tenemos está centrado en la descripción funcional de la revisión unitaria de tarifas.
+
 ### ToC
 1. [Definiciones](#definiciones)
 1. [Descripción revisión unitaria](#descripción-revisión-unitaria)
@@ -49,7 +51,7 @@ El Porcentaje evolución viajeros-kilómetros ` X ` se calcula aplicando la fór
 _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisión_Tarifas_v01r03_SE.odt)_
 
 1. Desde un contrato llegamos a la pantalla de Listado de tarifas del contrato:
-![image](https://user-images.githubusercontent.com/1719440/36046204-6ce61978-0dd8-11e8-8b4d-3a00224c1d9d.png)
+![Revisión de tarifas del contrato](images/Revisión-de-tarifas/listado-tarifas-contrato.png)
    1. Esta pantalla muestra la relación / historia de tarifas ordenadas por fecha.
    1. Indica si una tarifa es _Tarifa base_. Sólo puede haber una tarifa base.
    1. Indica si una tarifa es _Extraordinario_ u _Ordinaria_ en cuyo caso reseña si corresponde a datos calculados por el sistema o ajuste manual (_Datos teóricos Sí / No_).
@@ -69,7 +71,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
 1. Con [_Nuevo_] se crea una tarifa extraordinaria.
 
 1. Con [_Revisar Tarifa Ordinaria_] se crea una tarifa ordinaria:
-![image](https://user-images.githubusercontent.com/1719440/36049534-5f918acc-0de3-11e8-8169-55890997893d.png)
+![Cálculo de revisión de tarifas](images/Revisión-de-tarifas/cálculo-revisión-tarifas.png)
    1. Tiene que existir una tarifa base. Este campo no es editable.
    1. Hay que indicar una fecha de inicio de vigencia.
    1. Los campos viajeros-kilómetros se cargan con los valores existentes en el sistema. Se pueden editar.
@@ -84,7 +86,7 @@ _(descripción provisional basada en la propuesta EVS_VIAJABUS_Cálculo_Revisió
    1. En [Revisión tarifa ordinaria. Operatoria](https://github.com/JdA-GestionDelTransporte/viajabus/issues/43), se describe el funcionamiento general de esta pantalla.
 
 1. Pantalla consulta datos de cálculo de tarifa ordinaria:
-![image](https://user-images.githubusercontent.com/1719440/36050910-9d25bb42-0de8-11e8-8ea6-27f0ea9495d2.png)
+![Consulta de datos de cálculo de revisión de tarifas](images/Revisión-de-tarifas/consulta-datos-cálculo-revisión-tarifas.png)
    1. Todos los campos son de consulta. No se pueden editar.
    1. Para modificar una tarifa ordinaria se debe borrar y crear una nueva.
 
