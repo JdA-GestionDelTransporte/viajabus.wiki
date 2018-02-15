@@ -3,6 +3,8 @@ Describimos algunas herramientas que nos pueden ayudar a la hora de obtener las 
 ### ToC
 1. [Conceptos](#conceptos)
 1. [Obtener coordenadas de Google Maps](#obtener-coordenadas-de-google-maps)
+> ... EN CONSTRUCCIÓN ...
+
 
 ***
 
