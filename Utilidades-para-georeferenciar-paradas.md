@@ -4,6 +4,7 @@ Describimos algunas herramientas que nos pueden ayudar a la hora de obtener las 
 1. [Conceptos](#conceptos)
 1. [Obtener coordenadas de Google Maps](#obtener-coordenadas-de-google-maps)
 1. [Visualizar en mapa un punto y convertir coordenadas](#visualizar-en-mapa-un-punto-y-convertir-coordenadas)
+1. [Obtener una dirección postal a partir de coordenadas](#obtener-una-dirección-postal-a-partir-de-coordenadas)
 
 > ... EN CONSTRUCCIÓN ...
 
@@ -29,7 +30,7 @@ Ilustramos un ejemplo para obtener las coordenadas de la estación de autobuses 
 
 > En relación a las coordenadas obtenidas, observa que la primera componente es la **latitud** (_componente y_) y la segunda es la **longitud** (_componente x_).
 
-## Pasos: ##
+## Pasos:
 1. Accede a [Google Maps](https://www.google.es/maps) y en el cuadro de búsqueda detalla la ubicación a encontrar, en este ejemplo "estación de autobuses Plaza de Armas de Sevilla":
 
    Acertamos a la primera:
@@ -61,7 +62,7 @@ En la página http://epsg.io/ hay herramientas para visualizar un punto en un ma
 
 Relacionamos varios ejemplos de uso a partir del ejemplo anterior de la estación de autobuses.
 
-## Visualizar un lugar en los diferentes mapas disponibles ##
+## Visualizar un lugar en los diferentes mapas disponibles
 1. Desde la página inicial de [epsg.io](http://epsg.io/) pulsa en ` Get position on a map `:
 
    ![Botón Get position on a map](images/Paradas/ugp-epsg-02.png)
@@ -79,7 +80,7 @@ Relacionamos varios ejemplos de uso a partir del ejemplo anterior de la estació
 
    ![Estación autobuses](images/Paradas/ugp-epsg-04.png)
 
-## Cambiar el sistema de coordenadas ##
+## Cambiar el sistema de coordenadas
 1. Una vez situado en un punto, pulsa el botón ` Change ` para cambiar el sistema de coordenadas:
 
    ![Estación autobuses - botón Change](images/Paradas/ugp-epsg-05.png)
@@ -98,7 +99,7 @@ Relacionamos varios ejemplos de uso a partir del ejemplo anterior de la estació
 
       ![Estación autobuses UTM30](images/Paradas/ugp-epsg-08.png)
 
-## Transformar directamente coordenadas de un sistema a otro ##
+## Transformar directamente coordenadas de un sistema a otro
 1. Pulsando en ` Transform ` en la pantalla de mapa o en ` Transform coordinates ` desde la pantalla inicial llegas a una pantalla para transformar coordenadas entre sistemas de referencia:
 
    ![Transform coordinates](images/Paradas/ugp-epsg-09.png)
@@ -125,5 +126,36 @@ Relacionamos varios ejemplos de uso a partir del ejemplo anterior de la estació
 
       1. Pulsando en ` More details ` obtienes información detallada en relación al sistema de coordenadas seleccionado.
 
+
+[⇡ Ir a ToC](#toc)
+
+# Obtener una dirección postal a partir de coordenadas
+Este apartado describe cómo a partir de las coordenadas de un punto se pueden obtener la dirección postal más aproximada utilizando la aplicación [Telegeo](http://www.juntadeandalucia.es/institutodeestadisticaycartografia/telegeo):
+> La aplicación Telegeo (Tramitación Electrónica Georreferenciada) es una aplicación Web que permite la búsqueda y localización de un punto determinado del territorio de la Comunidad Autónoma obteniendo sus coordenadas normalizadas. A través de su visor web un usuario no especializado puede ubicar un elemento puntual y obtener su georreferenciación de diversas formas, entre las que se encuentran un fichero de texto con las coordenadas normalizadas, la publicación de un mapa web con la ubicación del elemento que puede ser visualizado automáticamente a través de una URL, la creación de este mapa en formato PDF, o la generación de un fichero en formato KML que puede ser incorporado al visor de Google Earth.
+
+> Esta herramienta permite realizar búsquedas de una localización y de manera manual permite ubicar el lugar en el punto de interés exacto para obtener así sus coordenadas correspondientes. Así mismo, la herramienta ofrece información adicional, como información catastral o una URL codificada, para acceder a un visor cartográfico con las capas seleccionadas y además permite visualizar la localización realizada sobre la ortofotografía y la cartografía catastral.
+
+![Telegeo](images/Paradas/ugp-telegeo-01.png)
+
+## Determina una dirección conocidas las coordenadas
+Como se indica introducción, el localizador geográfico [Telegeo](http://www.juntadeandalucia.es/institutodeestadisticaycartografia/telegeo) permite localizar un lugar de interés por varios métodos de búsqueda. Vamos a ejemplificar cómo utilizar uno de estos métodos para obtener una dirección a partir de unas coordenadas.
+
+1. Accede a [Telegeo](http://www.juntadeandalucia.es/institutodeestadisticaycartografia/telegeo) y selecciona la pestaña ` Búsqueda por Coordenadas `:
+
+   ![Telegeo pestaña Búsqueda por Coordenadas](images/Paradas/ugp-telegeo-02.png)
+
+1. Selecciona el tipo de coordenadas a utilizar. Para el ejemplo selcciona ` UTM HUSO 30 `:
+
+   ![Telegeo coordenadas HUSO30](images/Paradas/ugp-telegeo-03.png)
+
+1. Introduce el valor de las coordenadas y pulsa ` Buscar `:
+
+   ![Telegeo introduce corrdenadas](images/Paradas/ugp-telegeo-04.png)
+
+1. En la zona de resultados se muestra la dirección catastral que corresponde con las coordenadas:
+
+   ![Telegeo resultado dirección](images/Paradas/ugp-telegeo-05.png)
+
+En el siguiente ejemplo vemos qué podemos hacer si las coordenadas no nos facilitan en un primer intento una dirección catastral:
 
 [⇡ Ir a ToC](#toc)
