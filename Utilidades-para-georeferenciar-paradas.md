@@ -6,8 +6,6 @@ Describimos algunas herramientas que nos pueden ayudar a la hora de obtener las 
 1. [Visualizar en mapa un punto y convertir coordenadas](#visualizar-en-mapa-un-punto-y-convertir-coordenadas)
 1. [Obtener una dirección postal a partir de coordenadas](#obtener-una-dirección-postal-a-partir-de-coordenadas)
 
-> ... EN CONSTRUCCIÓN ...
-
 
 ***
 
