@@ -56,7 +56,7 @@ Ilustramos un ejemplo para obtener las coordenadas de la estación de autobuses 
 [⇡ Ir a ToC](#toc)
 
 # Visualizar en mapa un punto y convertir coordenadas
-En la página http://epsg.io/ hay herramientas para visualizar un punto en un mapa utilizando diferentes mapas ([Google Maps](https://www.google.es/maps), [Open Street Map](https://www.openstreetmap.org), ...). También puedes emplear diferentes sistemas de coordenadas y trasladar coordenadas de un sistema a otro.
+En la página http://epsg.io/ hay herramientas para visualizar un punto en un mapa utilizando diferentes mapas ([Google Maps](https://www.google.es/maps), [Open Street Map](https://www.openstreetmap.org), ...). También puedes emplear diferentes sistemas de coordenadas y proyecciones, y trasladar coordenadas de un sistema a otro.
 
 ![Web epsg.io](images/Paradas/ugp-epsg-01.png)
 
@@ -137,25 +137,41 @@ Este apartado describe cómo a partir de las coordenadas de un punto se pueden o
 
 ![Telegeo](images/Paradas/ugp-telegeo-01.png)
 
-## Determina una dirección conocidas las coordenadas
+## Conocidas las coordenadas, determina una dirección
 Como se indica introducción, el localizador geográfico [Telegeo](http://www.juntadeandalucia.es/institutodeestadisticaycartografia/telegeo) permite localizar un lugar de interés por varios métodos de búsqueda. Vamos a ejemplificar cómo utilizar uno de estos métodos para obtener una dirección a partir de unas coordenadas.
 
 1. Accede a [Telegeo](http://www.juntadeandalucia.es/institutodeestadisticaycartografia/telegeo) y selecciona la pestaña ` Búsqueda por Coordenadas `:
 
    ![Telegeo pestaña Búsqueda por Coordenadas](images/Paradas/ugp-telegeo-02.png)
 
-1. Selecciona el tipo de coordenadas a utilizar. Para el ejemplo selcciona ` UTM HUSO 30 `:
+1. Selecciona el tipo de coordenadas a utilizar. Para el ejemplo selecciona ` UTM HUSO 30 `:
 
    ![Telegeo coordenadas HUSO30](images/Paradas/ugp-telegeo-03.png)
 
 1. Introduce el valor de las coordenadas y pulsa ` Buscar `:
 
-   ![Telegeo introduce corrdenadas](images/Paradas/ugp-telegeo-04.png)
+   ![Telegeo introduce coordenadas](images/Paradas/ugp-telegeo-04.png)
 
 1. En la zona de resultados se muestra la dirección catastral que corresponde con las coordenadas:
 
    ![Telegeo resultado dirección](images/Paradas/ugp-telegeo-05.png)
 
 En el siguiente ejemplo vemos qué podemos hacer si las coordenadas no nos facilitan en un primer intento una dirección catastral:
+
+1. Tras introducir las coordenadas y pulsar ` Buscar `, en los resultados no aparece una dirección:
+
+   ![Telegeo sin resultado en la búsqueda de dirección](images/Paradas/ugp-telegeo-06.png)
+
+1. Pulsa en ` Siguiente `. Se muestra un mapa donde puedes ver representado por un círculo anaranjado la posición de las coordenadas que has indicado:
+
+   ![Telegeo mapa sin resultado en la búsqueda](images/Paradas/ugp-telegeo-07.png)
+
+1. Amplía el mapa y posiciona el ratón sobre la finca cercana más adecuada para la posición buscada (representado por un cuadrado verde en el ejemplo). En la esquina inferior derecha se muestran las coordenadas correspondientes a la posición del ratón. Anota las coordenadas (sin mover el ratón) y pulsa en ` Anterior `.
+
+   ![Telegeo sin resultado, coordenadas próximas](images/Paradas/ugp-telegeo-08.png)
+
+1. Introduce las nuevas coordenadas y pulsa ` Buscar `. Ya obtienes la dirección catastral de la parcela reseñada:
+
+   ![Telegeo re-introduce coordenadas](images/Paradas/ugp-telegeo-09.png)
 
 [⇡ Ir a ToC](#toc)
